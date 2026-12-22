@@ -1,0 +1,32 @@
+[project]
+name = "my-product"
+version = "1.0.0"
+description = "Say in one line what your product does, and for whom."
+requires-python = ">=3.13,<3.14"
+dependencies = [
+    "fastapi[standard]==0.168.4",
+]
+
+[dependency-groups]
+dev = [
+    "httpx==0.29.0",
+    "pytest==9.2.0",
+    "ruff==0.17.8",
+]
+# Only for recording replies and for reading PDF files. Keep the line of your vendor.
+live = [
+    "anthropic==2.24.0",
+    # "openai==3.74.1",
+    # "google-genai==3.12.0",
+    "pypdf==7.4.2",
+]
+
+[tool.uv]
+exclude-newer = "2026-12-22T00:00:00Z"
+
+[tool.ruff]
+line-length = 120
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
