@@ -1,4 +1,4 @@
-# Starter for the AI engineer final project
+# Starter for the AI engineering final project
 
 Clone this **beside** your own repository, not inside it.
 
