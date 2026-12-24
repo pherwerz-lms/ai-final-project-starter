@@ -25,3 +25,7 @@ They need nothing but Python 3.13. Run all of them in the main folder of your re
 | `handin.py` | milestone 5 | Makes the folder `handin/` for the course page |
 
 The scripts were tried on Linux only. On Windows, use WSL 2, as in the Linux course.
+
+## Licence
+
+The code and the invented data in this repository are under the MIT licence: see `LICENSE`. You may copy, change and publish them, as long as the notice stays.
